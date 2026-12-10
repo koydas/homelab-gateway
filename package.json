@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "http-proxy-middleware": "^4.2.0",
+    "http-proxy-middleware": "^4.2.2",
     "mongodb": "^7.5.0",
     "prom-client": "^15.1.3"
   },
